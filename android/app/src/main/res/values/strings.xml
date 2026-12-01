@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Préstamos RD</string>
+    <string name="title_activity_main">Préstamos RD</string>
+    <string name="package_name">do.prestamos.app</string>
+    <string name="custom_url_scheme">do.prestamos.app</string>
+</resources>
