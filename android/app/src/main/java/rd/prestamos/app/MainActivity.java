@@ -1,4 +1,4 @@
-package do.prestamos.app;
+package rd.prestamos.app;
 
 import android.os.Bundle;
 import android.view.WindowManager;

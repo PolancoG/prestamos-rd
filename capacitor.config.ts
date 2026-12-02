@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'do.prestamos.app',
+  appId: 'rd.prestamos.app',
   appName: 'Préstamos RD',
   webDir: 'dist',
   android: {

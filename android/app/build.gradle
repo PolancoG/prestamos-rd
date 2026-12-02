@@ -13,10 +13,10 @@ def releaseKeystorePath = System.getenv('ANDROID_KEYSTORE_FILE')
 def hasReleaseKeystore = releaseKeystorePath != null && file(releaseKeystorePath).exists()
 
 android {
-    namespace = "do.prestamos.app"
+    namespace = "rd.prestamos.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "do.prestamos.app"
+        applicationId "rd.prestamos.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode versionCodeValue
